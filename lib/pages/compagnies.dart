@@ -204,7 +204,7 @@ symmetric(horizontal: 16, vertical: 8),
                       Text('Bonjour,',
                           style:
                               TextStyle(color: Colors.white70, fontSize: 12)),
-                      Text('Mohammed Houssem',
+                      Text('Chaoui Abdessamed',
                           style: TextStyle(
                             color: Colors.white,
                             fontWeight: FontWeight.bold,

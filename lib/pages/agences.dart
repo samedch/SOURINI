@@ -131,7 +131,7 @@ class AgencesPage extends StatelessWidget {
                       Text('Bonjour,',
                           style: TextStyle(color: Colors.white70, fontSize: 12)),
                       Text(
-                        'Mohammed Houssem',
+                        'Chaoui Abdessamed',
                         style: TextStyle(
                           color: Colors.white,
                           fontWeight: FontWeight.bold,

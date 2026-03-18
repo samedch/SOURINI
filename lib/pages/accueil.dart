@@ -108,7 +108,7 @@ class _AccueilPageState extends State<AccueilPage> {
                               TextStyle(color: Colors.white70, fontSize: 12)),
                       Row(
                         children: [
-                          Text('Mohammed Houssem',
+                          Text('Chaoui Abdessamed',
                               style: TextStyle(
                                 color: Colors.white,
                                 fontWeight: FontWeight.bold,
